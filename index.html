@@ -3,22 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>卿筱苑 · 作品集</title>
-  <meta name="description" content="卿筱苑的个人作品集，展示前端开发、工具链实践与 AI 辅助学习成果。">
+  <title>卿筱苑 · 前端开发作品集</title>
+  <meta name="description" content="卿筱苑的个人作品集：前端开发、工具链实践与 AI 辅助开发。代码与提交记录全部公开可查。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239C4327'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="#top">卿筱苑<span>作品集</span></a>
-      <nav class="nav" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#projects">项目</a>
-        <a href="#process">流程</a>
-        <a href="#updates">动态</a>
-        <a href="#contact">联系</a>
-      </nav>
+      <a class="brand" href="#top">卿筱苑<span>PORTFOLIO</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="#capabilities">能力</a>
+          <a href="#about">关于</a>
+          <a href="#projects">作品</a>
+          <a href="#practice">实践</a>
+          <a href="#updates">动态</a>
+          <a href="#contact">联系</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -26,33 +36,95 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy reveal">
-          <p class="kicker">2026 · 开发工具与工程实践</p>
-          <h1>卿筱苑<br><em>Portfolio</em></h1>
-          <p class="hero-lead">前端开发 / 工具链实践 / AI 辅助学习</p>
-          <p class="hero-desc">这是一个记录课程实践与个人成长的作品集。这里有三个真实完成的项目、一条完整的开发流程，以及一次可验证的版本更新。</p>
+          <p class="kicker"><span class="dot"></span>开发工具与工程实践 · 期末作品 / 2026</p>
+          <h1>卿筱苑<span class="h1-en">QING XIAOYUAN</span></h1>
+          <p class="hero-role">前端开发 <i>/</i> 工程实践 <i>/</i> AI 辅助开发</p>
+          <p class="hero-lead">把页面做出来，也把过程讲清楚。</p>
+          <p class="hero-desc">借助 AI 辅助完成从需求规划、页面开发到版本管理与服务器部署的完整链路，关键决策与代码由我逐条确认。代码、提交记录与部署过程全部公开可查，每一步都可复现。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">查看项目</a>
-            <a class="btn btn-ghost" href="#about">关于我</a>
+            <a class="btn btn-primary" href="#projects">查看作品 <span>→</span></a>
+            <a class="btn btn-ghost" href="#practice">看工程实践</a>
           </div>
         </div>
         <aside class="hero-aside reveal">
-          <div class="issue">ISSUE<br><strong>01</strong></div>
-          <div class="hero-note">
-            <span>本次展示</span>
-            <p>从一行提示词开始，到网站真正跑在 Linux 服务器上。</p>
-          </div>
+          <figure class="hero-shot">
+            <div class="shot-bar"><i></i><i></i><i></i><span>github.com / 公开仓库</span></div>
+            <img src="assets/github-repo.png" alt="GitHub 仓库页面截图">
+            <figcaption>源码与提交历史 · 全部公开</figcaption>
+          </figure>
         </aside>
       </div>
-      <div class="wrap hero-meta">
-        <span>学号 2026316010029</span>
-        <span>HTML / CSS / JavaScript / Git / Linux / Nginx</span>
+
+      <div class="wrap">
+        <div class="stats reveal">
+          <div class="stat"><strong data-count="6">0</strong><span>次 Git 提交</span></div>
+          <div class="stat"><strong data-count="4">0</strong><span>类核心能力</span></div>
+          <div class="stat"><strong data-count="3">0</strong><span>个实践记录</span></div>
+          <div class="stat"><strong data-count="1">0</strong><span>个公开仓库</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">01</span>
+          <div>
+            <h2>能力矩阵</h2>
+            <p class="section-en">Capabilities</p>
+          </div>
+          <p class="head-note">按“前端—工程化—运维—协作”四条线组织，<br>每项都有对应的真实实践记录。</p>
+        </div>
+        <div class="cap-grid">
+          <article class="cap-card reveal">
+            <span class="cap-icon">&lt;/&gt;</span>
+            <h3>前端开发</h3>
+            <p>本项目的页面由这三项技术直接构成。</p>
+            <ul class="cap-list">
+              <li><strong>HTML / CSS</strong><span>搭建语义化结构与响应式布局</span></li>
+              <li><strong>JavaScript</strong><span>实现主题切换、滚动动效与交互</span></li>
+              <li><strong>浏览器渲染</strong><span>用无头浏览器逐板块截图核对</span></li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <span class="cap-icon">git</span>
+            <h3>工程化与版本控制</h3>
+            <p>用 SourceTree 做可视化提交，保留清晰历史。</p>
+            <ul class="cap-list">
+              <li><strong>Git / GitHub</strong><span>建立公开仓库并推送全部提交</span></li>
+              <li><strong>SourceTree</strong><span>按要求在其内完成建仓与逐次提交</span></li>
+              <li><strong>README</strong><span>编写项目说明与本地预览步骤</span></li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <span class="cap-icon">$_</span>
+            <h3>部署与运维</h3>
+            <p>静态站点在 Linux 环境下由 Nginx 提供服务。</p>
+            <ul class="cap-list">
+              <li><strong>Linux</strong><span>SSH 登录服务器并完成环境准备</span></li>
+              <li><strong>Nginx</strong><span>配置站点目录并检查配置语法</span></li>
+              <li><strong>命令行传输</strong><span>用 git pull 完成版本更新</span></li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <span class="cap-icon">AI</span>
+            <h3>协作与表达</h3>
+            <p>用提示词辅助生成初稿，再由人工判断与打磨。</p>
+            <ul class="cap-list">
+              <li><strong>AI 辅助开发</strong><span>生成页面初稿与文案候选</span></li>
+              <li><strong>规划与结构图</strong><span>先定板块与配色再动手实现</span></li>
+              <li><strong>Markdown</strong><span>编写规划、部署记录与展示文档</span></li>
+            </ul>
+          </article>
+        </div>
+        <p class="cap-foot reveal">以上均为本次项目中实际完成的工作，对应成果见下方实践记录与公开仓库。</p>
       </div>
     </section>
 
     <section id="about" class="section">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-no">01</span>
+          <span class="section-no">02</span>
           <div>
             <h2>关于我</h2>
             <p class="section-en">About</p>
@@ -60,21 +132,19 @@
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
-            <p class="lead">我关注前端页面如何实现得快、改得稳、部署得清楚。</p>
-            <p>在这门课程里，我完整经历了一个静态网站从规划、AI 辅助生成初稿、本地迭代、Git 版本管理，到 Linux + Nginx 部署上线的过程。比起“做过很多页面”，我更在意是否能把每一步讲清楚、复现出来。</p>
-            <p>这个作品集本身也是一次实践：它的每一次修改都会留下提交记录，并同步到服务器。</p>
+            <p class="lead">我关注的不只是页面长什么样，还有它是怎么被做出来的。</p>
+            <p>这个项目完整走过了一条工程链路：先写规划、定结构，再用 AI 辅助生成初稿，之后本地迭代、用 SourceTree 分次提交，最后部署到 Linux 服务器由 Nginx 提供服务。</p>
+            <p>比起一个“看起来完成”的页面，我更在意每一步是否可复现、可讲清楚——所以提交历史、命令记录和规划文档都保留了下来，作为过程的证据。</p>
           </div>
-          <div class="skills reveal">
-            <h3>技能标签</h3>
+          <div class="about-side reveal">
+            <dl class="facts">
+              <div><dt>学号</dt><dd>2026316010029</dd></div>
+              <div><dt>方向</dt><dd>前端开发 / 工具链实践</dd></div>
+              <div><dt>课程</dt><dd>开发工具与工程实践</dd></div>
+              <div><dt>状态</dt><dd><span class="live"><i></i>持续更新中</span></dd></div>
+            </dl>
             <div class="tag-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Git</span>
-              <span>Linux</span>
-              <span>Nginx</span>
-              <span>AI 辅助开发</span>
-              <span>Markdown</span>
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>SourceTree</span><span>Linux</span><span>Nginx</span><span>AI 辅助开发</span>
             </div>
           </div>
         </div>
@@ -84,104 +154,97 @@
     <section id="projects" class="section section-tint">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-no">02</span>
+          <span class="section-no">03</span>
           <div>
-            <h2>项目作品</h2>
-            <p class="section-en">Selected works</p>
+            <h2>作品与记录</h2>
+            <p class="section-en">Works &amp; Records</p>
           </div>
+          <p class="head-note">三个板块，对应三种能力：<br>实现、协作、规划。</p>
         </div>
-        <p class="section-intro reveal">三个项目都来自本课程的真实实践，截图与提交记录可以在后续文档中逐项对应。</p>
 
         <div class="projects-grid">
           <article class="project-card reveal">
-            <div class="project-visual visual-deploy">
-              <div class="mock-window">
-                <div class="mock-bar"><i></i><i></i><i></i><span>terminal — ssh</span></div>
-                <div class="mock-body">
-                  <p><b>$</b> ssh user@server</p>
-                  <p><b>$</b> nginx -t</p>
-                  <p class="ok">syntax is ok</p>
-                  <p><b>$</b> systemctl status nginx</p>
-                </div>
-              </div>
-            </div>
+            <div class="project-visual"><img src="assets/site-preview.png" alt="个人网站页面截图"></div>
             <div class="project-body">
-              <span class="project-no">01</span>
-              <h3>个人网站部署实践</h3>
-              <p>把本地静态页面部署到 Linux 服务器，通过 Nginx 配置站点目录并完成访问验证。</p>
-              <div class="tags"><span>Linux</span><span>Nginx</span><span>SSH</span></div>
+              <span class="project-no">01 / 实现</span>
+              <h3>个人网站作品集</h3>
+              <p>一个从零搭建的静态单页站点：语义化结构、响应式布局、滚动交互与深浅主题，包含完整的工程记录。</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <details><summary>查看实现要点</summary><p>单页滚动结构配合 IntersectionObserver 做入场动画与导航高亮；用 CSS 变量统一控制两套主题；版本号由脚本常量集中管理，便于验证一次完整更新。</p></details>
             </div>
           </article>
 
           <article class="project-card reveal">
-            <div class="project-visual visual-git">
-              <div class="mock-window">
-                <div class="mock-bar"><i></i><i></i><i></i><span>git log</span></div>
-                <div class="mock-body">
-                  <p><b>8f3a2c1</b> docs: update deploy notes</p>
-                  <p><b>6b1d9e4</b> feat: add project cards</p>
-                  <p><b>4c7e0a2</b> style: warm magazine theme</p>
-                  <p><b>1a2b3c4</b> init: portfolio scaffold</p>
-                </div>
-              </div>
-            </div>
+            <div class="project-visual"><img src="assets/github-commits.png" alt="GitHub 提交历史截图"></div>
             <div class="project-body">
-              <span class="project-no">02</span>
+              <span class="project-no">02 / 协作</span>
               <h3>Git 版本管理实践</h3>
-              <p>建立公开仓库、编写 README，并用多次有意义的提交记录展示迭代过程。</p>
-              <div class="tags"><span>Git</span><span>GitHub / Gitee</span><span>Markdown</span></div>
+              <p>在 SourceTree 中按功能拆分提交，公开仓库保留从初始化、页面主体、样式、脚本到文档的完整历史。</p>
+              <div class="tags"><span>Git</span><span>GitHub</span><span>SourceTree</span></div>
+              <details><summary>查看提交策略</summary><p>每次提交只包含一个明确的变更单元，提交信息用 init / feat / style / docs 前缀标注类型，历史可一眼看出开发顺序。</p></details>
             </div>
           </article>
 
           <article class="project-card reveal">
-            <div class="project-visual visual-ai">
-              <div class="mock-window">
-                <div class="mock-bar"><i></i><i></i><i></i><span>prompt.md</span></div>
-                <div class="mock-body">
-                  <p class="prompt">“请设计一个暖色杂志风的单页作品集……”</p>
-                  <p>→ 生成初稿</p>
-                  <p>→ 人工调整结构与文案</p>
-                  <p>→ 本地预览确认</p>
-                </div>
-              </div>
-            </div>
+            <div class="project-visual"><img src="assets/plan-01.png" alt="网站规划结构图"></div>
             <div class="project-body">
-              <span class="project-no">03</span>
-              <h3>AI 辅助开发实验</h3>
-              <p>用提示词生成页面初稿，再结合课程要求进行人工修改、取舍与反复验证。</p>
-              <div class="tags"><span>AI Prompt</span><span>HTML</span><span>CSS</span></div>
+              <span class="project-no">03 / 规划</span>
+              <h3>规划与 AI 辅助设计</h3>
+              <p>开发前先产出板块结构与配色规划，再用提示词辅助生成初稿，最后逐条筛选、改写和定稿。</p>
+              <div class="tags"><span>结构设计</span><span>AI Prompt</span><span>Markdown</span></div>
+              <details><summary>查看工作方式</summary><p>AI 负责快速铺出结构与候选文案，人负责判断取舍、统一语气、核对事实。规划文档随网站一起迭代，保持与最终实现一致。</p></details>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="process" class="section">
+    <section id="practice" class="section section-dark">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="section-no">03</span>
-          <div>
-            <h2>开发流程</h2>
-            <p class="section-en">Process</p>
-          </div>
-        </div>
-        <ol class="timeline">
-          <li class="reveal"><span>01</span><h3>需求规划</h3><p>确定主题、栏目与风格，先写网站规划再动手。</p></li>
-          <li class="reveal"><span>02</span><h3>AI 生成初稿</h3><p>用关键提示词生成页面结构与基础样式。</p></li>
-          <li class="reveal"><span>03</span><h3>本地迭代</h3><p>在 VS Code 中预览，调整文案、配色与交互。</p></li>
-          <li class="reveal"><span>04</span><h3>Git 提交</h3><p>分阶段提交，保持清晰、可追溯的提交历史。</p></li>
-          <li class="reveal"><span>05</span><h3>Linux 部署</h3><p>通过 SSH 与 Nginx 完成上线和浏览器验证。</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="updates" class="section section-tint">
-      <div class="wrap">
-        <div class="section-head reveal">
+        <div class="section-head light reveal">
           <span class="section-no">04</span>
           <div>
+            <h2>工程实践</h2>
+            <p class="section-en">Engineering practice</p>
+          </div>
+          <p class="head-note">不是效果图，是真实敲过的命令。<br>过程记录随部署推进持续补全。</p>
+        </div>
+        <div class="practice-grid">
+          <div class="practice-steps reveal">
+            <div class="pstep"><span>01</span><div><h3>建仓库</h3><p>在 SourceTree 创建本地仓库，按功能分次提交。</p></div></div>
+            <div class="pstep"><span>02</span><div><h3>推远端</h3><p>推送到公开 GitHub 仓库，建立 upstream 跟踪分支。</p></div></div>
+            <div class="pstep"><span>03</span><div><h3>配服务器</h3><p>SSH 登录 Linux，安装并启动 Nginx，检查配置语法。</p></div></div>
+            <div class="pstep"><span>04</span><div><h3>上线与更新</h3><p>命令行传输文件 / git pull，刷新浏览器验证结果。</p></div></div>
+          </div>
+          <div class="terminal reveal">
+            <div class="terminal-bar"><span class="lights"><i></i><i></i><i></i></span><span>~/2026316010029-portfolio — bash</span><button class="copy-btn" id="copyBtn" type="button">复制</button></div>
+            <pre class="terminal-body" id="terminalText"><code><span class="c"># 查看提交历史</span>
+<span class="p">$</span> git log --oneline
+dfda453 docs: 添加网站规划文档与结构图
+fedeadc feat: 添加版本控制与交互脚本
+29bad99 style: 完成暖色杂志风样式
+279876d feat: 添加网站页面主体
+0f6e76e init: 初始化项目结构与 README
+
+<span class="c"># 检查 Nginx 配置语法</span>
+<span class="p">$</span> sudo nginx -t
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+<span class="c"># 服务器拉取最新版本</span>
+<span class="p">$</span> git pull origin main
+Already up to date.</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">05</span>
+          <div>
             <h2>更新动态</h2>
-            <p class="section-en">Latest update</p>
+            <p class="section-en">Changelog</p>
           </div>
         </div>
         <div class="update-card reveal">
@@ -189,17 +252,16 @@
             <span class="version" id="version-tag">v1.0</span>
             <span class="update-date">2026.12.05</span>
           </div>
-          <h3>页面初版发布</h3>
-          <p>完成六个板块的搭建，并接入 Git 提交与 Nginx 部署流程。当前版本号由脚本文件统一控制，便于演示版本更新。</p>
-          <p class="update-hint">演示路径：本地修改 → git commit / push → 服务器更新 → 浏览器刷新验证。</p>
+          <h3>站点初版发布</h3>
+          <p>完成能力矩阵、作品记录与工程实践板块，代码已推送至公开仓库，提交历史保留 5 次记录。后续迭代会继续显示在这里。</p>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
+    <section id="contact" class="section section-tint">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-no">05</span>
+          <span class="section-no">06</span>
           <div>
             <h2>联系方式</h2>
             <p class="section-en">Contact</p>
@@ -207,12 +269,12 @@
         </div>
         <div class="contact-grid reveal">
           <div>
-            <h3>想看源码或继续交流？</h3>
-            <p>仓库将设为公开，包含完整源码、README 与提交历史。邮箱与仓库链接会在最终提交前替换为真实地址。</p>
+            <h3>想看源码？</h3>
+            <p>源码、提交历史和部署说明都放在公开仓库里，点击即可查看。</p>
           </div>
           <div class="contact-links">
-            <a href="#" class="contact-link">Gitee / GitHub 仓库 <span>↗</span></a>
-            <a href="mailto:hello@example.com" class="contact-link">邮箱联系 <span>↗</span></a>
+            <a href="https://github.com/Tangram77/2026316010029-portfolio" class="contact-link" target="_blank" rel="noopener">查看 GitHub 仓库 <span>↗</span></a>
+            <a href="https://github.com/Tangram77" class="contact-link" target="_blank" rel="noopener">GitHub 主页 <span>↗</span></a>
           </div>
         </div>
       </div>
