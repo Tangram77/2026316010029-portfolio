@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>卿筱苑 · 作品集</title>
+  <meta name="description" content="卿筱苑的个人作品集，展示前端开发、工具链实践与 AI 辅助学习成果。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">卿筱苑<span>作品集</span></a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#process">流程</a>
+        <a href="#updates">动态</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy reveal">
+          <p class="kicker">2026 · 开发工具与工程实践</p>
+          <h1>卿筱苑<br><em>Portfolio</em></h1>
+          <p class="hero-lead">前端开发 / 工具链实践 / AI 辅助学习</p>
+          <p class="hero-desc">这是一个记录课程实践与个人成长的作品集。这里有三个真实完成的项目、一条完整的开发流程，以及一次可验证的版本更新。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看项目</a>
+            <a class="btn btn-ghost" href="#about">关于我</a>
+          </div>
+        </div>
+        <aside class="hero-aside reveal">
+          <div class="issue">ISSUE<br><strong>01</strong></div>
+          <div class="hero-note">
+            <span>本次展示</span>
+            <p>从一行提示词开始，到网站真正跑在 Linux 服务器上。</p>
+          </div>
+        </aside>
+      </div>
+      <div class="wrap hero-meta">
+        <span>学号 2026316010029</span>
+        <span>HTML / CSS / JavaScript / Git / Linux / Nginx</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">01</span>
+          <div>
+            <h2>关于我</h2>
+            <p class="section-en">About</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">我关注前端页面如何实现得快、改得稳、部署得清楚。</p>
+            <p>在这门课程里，我完整经历了一个静态网站从规划、AI 辅助生成初稿、本地迭代、Git 版本管理，到 Linux + Nginx 部署上线的过程。比起“做过很多页面”，我更在意是否能把每一步讲清楚、复现出来。</p>
+            <p>这个作品集本身也是一次实践：它的每一次修改都会留下提交记录，并同步到服务器。</p>
+          </div>
+          <div class="skills reveal">
+            <h3>技能标签</h3>
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Git</span>
+              <span>Linux</span>
+              <span>Nginx</span>
+              <span>AI 辅助开发</span>
+              <span>Markdown</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">02</span>
+          <div>
+            <h2>项目作品</h2>
+            <p class="section-en">Selected works</p>
+          </div>
+        </div>
+        <p class="section-intro reveal">三个项目都来自本课程的真实实践，截图与提交记录可以在后续文档中逐项对应。</p>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual visual-deploy">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i><span>terminal — ssh</span></div>
+                <div class="mock-body">
+                  <p><b>$</b> ssh user@server</p>
+                  <p><b>$</b> nginx -t</p>
+                  <p class="ok">syntax is ok</p>
+                  <p><b>$</b> systemctl status nginx</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-no">01</span>
+              <h3>个人网站部署实践</h3>
+              <p>把本地静态页面部署到 Linux 服务器，通过 Nginx 配置站点目录并完成访问验证。</p>
+              <div class="tags"><span>Linux</span><span>Nginx</span><span>SSH</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-git">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i><span>git log</span></div>
+                <div class="mock-body">
+                  <p><b>8f3a2c1</b> docs: update deploy notes</p>
+                  <p><b>6b1d9e4</b> feat: add project cards</p>
+                  <p><b>4c7e0a2</b> style: warm magazine theme</p>
+                  <p><b>1a2b3c4</b> init: portfolio scaffold</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-no">02</span>
+              <h3>Git 版本管理实践</h3>
+              <p>建立公开仓库、编写 README，并用多次有意义的提交记录展示迭代过程。</p>
+              <div class="tags"><span>Git</span><span>GitHub / Gitee</span><span>Markdown</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-ai">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i><span>prompt.md</span></div>
+                <div class="mock-body">
+                  <p class="prompt">“请设计一个暖色杂志风的单页作品集……”</p>
+                  <p>→ 生成初稿</p>
+                  <p>→ 人工调整结构与文案</p>
+                  <p>→ 本地预览确认</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-no">03</span>
+              <h3>AI 辅助开发实验</h3>
+              <p>用提示词生成页面初稿，再结合课程要求进行人工修改、取舍与反复验证。</p>
+              <div class="tags"><span>AI Prompt</span><span>HTML</span><span>CSS</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">03</span>
+          <div>
+            <h2>开发流程</h2>
+            <p class="section-en">Process</p>
+          </div>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><span>01</span><h3>需求规划</h3><p>确定主题、栏目与风格，先写网站规划再动手。</p></li>
+          <li class="reveal"><span>02</span><h3>AI 生成初稿</h3><p>用关键提示词生成页面结构与基础样式。</p></li>
+          <li class="reveal"><span>03</span><h3>本地迭代</h3><p>在 VS Code 中预览，调整文案、配色与交互。</p></li>
+          <li class="reveal"><span>04</span><h3>Git 提交</h3><p>分阶段提交，保持清晰、可追溯的提交历史。</p></li>
+          <li class="reveal"><span>05</span><h3>Linux 部署</h3><p>通过 SSH 与 Nginx 完成上线和浏览器验证。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="updates" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">04</span>
+          <div>
+            <h2>更新动态</h2>
+            <p class="section-en">Latest update</p>
+          </div>
+        </div>
+        <div class="update-card reveal">
+          <div class="update-top">
+            <span class="version" id="version-tag">v1.0</span>
+            <span class="update-date">2026.12.05</span>
+          </div>
+          <h3>页面初版发布</h3>
+          <p>完成六个板块的搭建，并接入 Git 提交与 Nginx 部署流程。当前版本号由脚本文件统一控制，便于演示版本更新。</p>
+          <p class="update-hint">演示路径：本地修改 → git commit / push → 服务器更新 → 浏览器刷新验证。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-no">05</span>
+          <div>
+            <h2>联系方式</h2>
+            <p class="section-en">Contact</p>
+          </div>
+        </div>
+        <div class="contact-grid reveal">
+          <div>
+            <h3>想看源码或继续交流？</h3>
+            <p>仓库将设为公开，包含完整源码、README 与提交历史。邮箱与仓库链接会在最终提交前替换为真实地址。</p>
+          </div>
+          <div class="contact-links">
+            <a href="#" class="contact-link">Gitee / GitHub 仓库 <span>↗</span></a>
+            <a href="mailto:hello@example.com" class="contact-link">邮箱联系 <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>
