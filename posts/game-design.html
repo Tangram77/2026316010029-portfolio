@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>最近在玩的游戏，和它给我的设计启发 · 卿筱苑的博客</title>
+  <meta name="description" content="游戏里的界面和信息层级，其实和网页设计是相通的。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../index.html#posts">文章</a>
+          <a href="../archive.html">归档</a>
+          <a href="../about.html">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <article class="wrap article">
+    <a class="back" href="../index.html">← 返回首页</a>
+
+    <div class="article-head">
+      <span class="cat interest">兴趣</span>
+      <h1>最近在玩的游戏，和它给我的设计启发</h1>
+      <div class="article-meta">
+        <span>2026.11.20</span>
+        <span>约 4 分钟</span>
+        <span>#游戏 #设计</span>
+      </div>
+    </div>
+
+    <figure class="article-cover">
+      <img src="../assets/cover-game.svg" alt="游戏界面信息层级示意图">
+    </figure>
+
+    <div class="article-body">
+      <p>最近玩得比较多的是两类：一类是开放世界，一类是手机上随手能开一局的。玩着玩着会走神去想：这个界面的信息是怎么排的？为什么我一眼就知道该点哪？</p>
+
+      <h2>信息层级比装饰重要</h2>
+
+      <p>开放世界游戏的主菜单是个很好的例子。它通常只做一件事：把「继续游戏」放在最显眼的位置，一个大按钮占掉半个屏幕；存档、设置、退出这些小入口全部收进角落。因为你打开游戏有九成是想继续玩，它就假设了这一件事，而不是给你十二个平级按钮让你慢慢挑。</p>
+
+      <p>任务列表也一样。主线、支线、日常会分开，正在进行的那一条永远在最上面，还带一个距离提示。你不需要「找」当前该做什么，界面直接把答案递过来。</p>
+
+      <p>这件事和我做网页时遇到的问题是同一个：用户打开页面，第一眼该看到什么？如果所有东西都一样大、一样亮，那等于什么都没强调。</p>
+
+      <blockquote>
+        <p>好的界面不让你「找」信息，而是让信息在该出现的时候自己出现。</p>
+      </blockquote>
+
+      <h2>反馈要即时</h2>
+
+      <p>游戏里点一个按钮，一定有音效、有动画、有状态变化。网页也类似——按钮按下去该有反馈，滚动该有节奏，否则用户会怀疑自己是不是点错了。</p>
+
+      <p>手机上那种随手开一局的游戏，反馈做得最密：合成成功有光效，失败有震动，连点两下会有轻微的缩放。这些都不影响玩法，但少了它，操作会变得「黏」，你会不确定自己到底点到了没有。</p>
+
+      <p>我在做这个博客的深色主题切换时就想到过这一点：按钮按下必须立刻变、图标必须换、背景要有一个很短的过渡。慢半秒，用户就会怀疑。</p>
+
+      <h2>克制</h2>
+
+      <p>还有一类游戏走的是相反的路：HUD 极简，屏幕角落只有一条血条，没有小地图、没有任务箭头、没有伤害数字。它逼你把注意力放回场景本身——路怎么走、敌人在哪，全靠自己看。</p>
+
+      <p>第一次玩会很不适应，玩久了会发现：信息少，反而更有代入感。网页的留白是同一个道理。把所有东西都塞进首屏，访问者反而不知道该看哪；留出空白，重要的东西才浮得出来。</p>
+
+      <h2>最后</h2>
+
+      <p>打游戏和做设计在我这里不是两件事。看多了好界面，做网页时的直觉会变准；做多了网页，玩游戏时也会忍不住分析它的交互。</p>
+
+      <p>副作用是，现在很难完全放松地玩——看到做得差的菜单，手会痒。</p>
+    </div>
+
+    <a class="back" href="../index.html">← 返回首页</a>
+  </article>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>

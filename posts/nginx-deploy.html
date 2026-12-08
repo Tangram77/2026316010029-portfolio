@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux + Nginx 部署静态站：完整命令流程 · 卿筱苑的博客</title>
+  <meta name="description" content="从 SSH 登录到 nginx -t 通过，把静态站部署到服务器上要走的每一步命令，以及三个最容易撞上的报错。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../index.html#posts">文章</a>
+          <a href="../archive.html">归档</a>
+          <a href="../about.html">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <article class="wrap article">
+    <a class="back" href="../index.html">← 返回首页</a>
+
+    <div class="article-head">
+      <span class="cat tech">技术</span>
+      <h1>Linux + Nginx 部署静态站：完整命令流程</h1>
+      <div class="article-meta">
+        <span>2026.12.06</span>
+        <span>约 6 分钟</span>
+        <span>#Linux #Nginx #部署</span>
+      </div>
+    </div>
+
+    <figure class="article-cover">
+      <img src="../assets/cover-nginx.svg" alt="服务器与 Nginx 部署示意图">
+    </figure>
+
+    <div class="article-body">
+      <p>把网页做好只是第一步，让它能被别人打开是另一件事。这篇把我这次部署用到的命令按顺序记下来，每一步都写了该验证什么——记命令容易，记「怎么确认它成了」才难。</p>
+
+      <h2>一、登录服务器，先确认系统</h2>
+
+      <pre><code>ssh root@你的服务器IP
+cat /etc/os-release</code></pre>
+
+      <p>先看系统版本。后面的包管理命令取决于它是 Ubuntu/Debian 还是 CentOS/RHEL，这篇按 Ubuntu 22.04 写。系统选纯系统镜像，不要预装面板或建站环境，否则命令行记录里全是别人的东西。</p>
+
+      <h2>二、安装并启动 Nginx</h2>
+
+      <pre><code>sudo apt update
+sudo apt install -y nginx
+sudo systemctl enable --now nginx
+systemctl status nginx</code></pre>
+
+      <p>看到 <code>active (running)</code> 就说明服务起来了。<code>enable</code> 是让它在开机时自动启动，少了这一步，服务器一重启网站就打不开。</p>
+
+      <h2>三、把文件放到服务器上</h2>
+
+      <p>课程要求文件传输在命令行完成。我选的是在服务器上 <code>git clone</code>，之后每次更新只需要 <code>git pull</code>，比反复 scp 省事，也天然保留了版本记录：</p>
+
+      <pre><code>sudo mkdir -p /var/www/portfolio
+cd /var/www/portfolio
+sudo git clone https://github.com/Tangram77/2026316010029-portfolio.git .
+sudo chown -R www-data:www-data /var/www/portfolio</code></pre>
+
+      <p>用 HTTPS 地址就不必在服务器上配置 GitHub 的 SSH 密钥。最后那句改属主是为了让 Nginx 有读权限——如果服务器上没有 <code>git</code>，先 <code>apt install -y git</code>。</p>
+
+      <h2>四、配置站点，检查语法再重载</h2>
+
+      <pre><code>sudo nano /etc/nginx/sites-available/portfolio</code></pre>
+
+      <p>写入这样一段：</p>
+
+      <pre><code>server {
+    listen 80;
+    server_name _;
+    root /var/www/portfolio;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}</code></pre>
+
+      <p>然后启用配置、关掉默认站点、检查语法、重载：</p>
+
+      <pre><code>sudo ln -s /etc/nginx/sites-available/portfolio /etc/nginx/sites-enabled/
+sudo rm -f /etc/nginx/sites-enabled/default
+sudo nginx -t
+sudo systemctl reload nginx</code></pre>
+
+      <p><code>nginx -t</code> 必须通过再 reload。语法错的时候 reload 会失败，但旧进程还在正常跑——很容易误以为改动已经生效，然后对着「怎么没变化」浪费时间。</p>
+
+      <h2>五、三个最容易撞上的报错</h2>
+
+      <p>下面三个是静态站部署里最常见的，报错信息按原样记下来，方便对照排查。</p>
+
+      <pre><code>403 Forbidden
+# 目录权限不对，或 root 指向的目录里没有 index.html
+ls -l /var/www/portfolio
+# 目录至少要有 x 权限，文件属主建议 www-data</code></pre>
+
+      <pre><code>nginx: [emerg] unexpected "}" in /etc/nginx/sites-enabled/portfolio:12
+# 少写分号，或括号不配对；按报错里的行号去改</code></pre>
+
+      <pre><code>curl: (7) Failed to connect to ... port 80: Connection refused
+# 服务没起，或者云服务器安全组没放行 80
+systemctl status nginx
+# 安全组需要单独加 80 端口规则，系统里开的防火墙不算</code></pre>
+
+      <h2>六、验证：先本机，再外面</h2>
+
+      <pre><code>curl -I http://127.0.0.1
+curl -I http://服务器公网IP</code></pre>
+
+      <p>两处都返回 <code>HTTP/1.1 200 OK</code>，才算配置和网络都通了。这个顺序的价值在于缩小范围：本机就不通，问题在 Nginx 配置；本机通、外部不通，基本是安全组或防火墙。</p>
+
+      <!-- 部署完成后在此插入真实截图：
+      <figure>
+        <img src="../assets/deploy-shot.png" alt="部署成功后浏览器访问服务器 IP 的截图">
+        <figcaption>浏览器访问服务器公网 IP</figcaption>
+      </figure>
+      -->
+
+      <h2>七、上线后怎么更新</h2>
+
+      <figure>
+        <img src="../assets/diagram-deploy-flow.svg" alt="一次更新的完整链路">
+        <figcaption>一次更新的完整链路，脚本与服务端不直接改文件</figcaption>
+      </figure>
+
+      <p>网站上线之后，改内容不用再碰服务器配置，只需要拉代码：</p>
+
+      <pre><code>cd /var/www/portfolio
+sudo git pull
+sudo systemctl reload nginx</code></pre>
+
+      <p>静态文件是直接读磁盘的，<code>git pull</code> 之后刷新浏览器就能看到新内容；reload 是顺手确认配置也没问题。这也是我选 git 而不是 scp 的原因——更新动作只有一条命令，不容易漏文件。</p>
+
+      <h2>小结</h2>
+
+      <p>部署这件事，命令本身不难，难的是每一步都要验证：服务起来没有、配置语法对不对、端口通不通、权限够不够。把这四件事按顺序确认一遍，问题基本都能定位到自己能解决的范围里。</p>
+    </div>
+
+    <a class="back" href="../index.html">← 返回首页</a>
+  </article>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>

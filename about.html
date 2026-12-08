@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 · 卿筱苑的博客</title>
+  <meta name="description" content="关于卿筱苑：一个喜欢折腾网页、游戏和影像的大三学生。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="index.html#posts">文章</a>
+          <a href="archive.html">归档</a>
+          <a href="about.html" class="active">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>关于我</h2>
+        <span class="en">About</span>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p class="lead">大三学生，正在学怎么把想法做成能被访问的东西。</p>
+          <p>这个博客是我在《开发工具与工程实践》课上做的个人网站。从写规划、定结构，到用 AI 辅助生成初稿，再本地改、用 SourceTree 分次提交、部署到 Linux 服务器上的 Nginx，整条链路自己走了一遍。</p>
+          <p>技术上我还在入门阶段，能写简单的 HTML/CSS/JavaScript，也在学 Git、Linux 这些工具。比起“看起来很厉害”，我更在意每一步能不能讲明白、能不能复现。</p>
+          <p>技术之外，我喜欢听歌、看番剧和电影，也常玩游戏。这个博客里除了学习笔记，也会写这些。</p>
+
+          <div class="tag-list">
+            <span>HTML / CSS</span>
+            <span>JavaScript</span>
+            <span>Git</span>
+            <span>SourceTree</span>
+            <span>Linux</span>
+            <span>Nginx</span>
+            <span>AI 辅助开发</span>
+            <span>音乐</span>
+            <span>影像</span>
+            <span>游戏</span>
+          </div>
+        </div>
+
+        <aside class="facts">
+          <div><dt>学号</dt><dd>2026316010029</dd></div>
+          <div><dt>年级</dt><dd>大三</dd></div>
+          <div><dt>方向</dt><dd>前端开发 / 工具链实践</dd></div>
+          <div><dt>课程</dt><dd>开发工具与工程实践</dd></div>
+          <div><dt>联络</dt><dd><a href="https://github.com/Tangram77" target="_blank" rel="noopener" style="color:var(--accent)">GitHub 主页 ↗</a></dd></div>
+          <div><dt>仓库</dt><dd><a href="https://github.com/Tangram77/2026316010029-portfolio" target="_blank" rel="noopener" style="color:var(--accent)">2026316010029-portfolio ↗</a></dd></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>

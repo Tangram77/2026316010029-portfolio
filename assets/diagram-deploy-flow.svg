@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img">
+  <rect width="760" height="300" fill="#F3EADD"/>
+  <g font-family="Consolas, monospace" font-size="12">
+    <rect x="40" y="120" width="120" height="64" fill="#FFFDF9" stroke="#B9AA99"/>
+    <text x="100" y="146" text-anchor="middle" fill="#A85436">local</text>
+    <text x="100" y="168" text-anchor="middle" fill="#6E665F" font-size="11">本地改文件</text>
+    <rect x="190" y="120" width="120" height="64" fill="#FFFDF9" stroke="#B9AA99"/>
+    <text x="250" y="146" text-anchor="middle" fill="#A85436">git push</text>
+    <text x="250" y="168" text-anchor="middle" fill="#6E665F" font-size="11">推送到 GitHub</text>
+    <rect x="340" y="120" width="120" height="64" fill="#FFFDF9" stroke="#B9AA99"/>
+    <text x="400" y="146" text-anchor="middle" fill="#A85436">git pull</text>
+    <text x="400" y="168" text-anchor="middle" fill="#6E665F" font-size="11">服务器拉取</text>
+    <rect x="490" y="120" width="120" height="64" fill="#FFFDF9" stroke="#B9AA99"/>
+    <text x="550" y="146" text-anchor="middle" fill="#A85436">nginx -t</text>
+    <text x="550" y="168" text-anchor="middle" fill="#6E665F" font-size="11">检查配置</text>
+    <rect x="630" y="120" width="120" height="64" fill="#FFFDF9" stroke="#B9AA99"/>
+    <text x="690" y="146" text-anchor="middle" fill="#A85436">refresh</text>
+    <text x="690" y="168" text-anchor="middle" fill="#6E665F" font-size="11">刷新验证</text>
+    <path d="M160 152 H186" stroke="#6E665F" stroke-width="1.5" fill="none" marker-end="url(#br)"/>
+    <path d="M310 152 H336" stroke="#6E665F" stroke-width="1.5" fill="none" marker-end="url(#br)"/>
+    <path d="M460 152 H486" stroke="#6E665F" stroke-width="1.5" fill="none" marker-end="url(#br)"/>
+    <path d="M610 152 H636" stroke="#6E665F" stroke-width="1.5" fill="none" marker-end="url(#br)"/>
+  </g>
+  <defs><marker id="br" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0 L10 5 L0 10" fill="#6E665F"/></marker></defs>
+  <text x="40" y="60" font-family="Consolas, monospace" font-size="12" fill="#A85436" letter-spacing="2">CHANGE TO LIVE</text>
+  <text x="40" y="246" font-family="Consolas, monospace" font-size="11" fill="#6E665F">每次更新走同一条链路，不直接改服务器上的文件。</text></svg>

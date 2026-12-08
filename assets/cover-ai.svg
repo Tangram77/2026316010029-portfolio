@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+  <rect width="640" height="400" fill="#F3EADD"/>
+  <rect width="12" height="400" fill="#A85436"/>
+  <text x="60" y="72" font-family="Consolas, monospace" font-size="13" letter-spacing="3" fill="#A85436">TECH</text>
+  <text x="580" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#6E665F">2026</text>
+  <line x1="60" y1="92" x2="580" y2="92" stroke="#A85436" stroke-opacity="0.35"/>
+  <text x="52" y="334" font-family="Georgia, 'Times New Roman', serif" font-size="160" font-weight="700" fill="#A85436" fill-opacity="0.15">03</text>
+  <g fill="none" stroke="#A85436">
+    <rect x="392" y="136" width="120" height="120" stroke-opacity="0.55"/>
+    <rect x="452" y="196" width="120" height="120" fill="#F3EADD" stroke-opacity="0.9" stroke-dasharray="6 5"/>
+    <circle cx="452" cy="196" r="5" fill="#A85436" stroke="none"/>
+  </g>
+</svg>

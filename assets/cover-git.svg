@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#211D1A"/>
+  <rect x="40" y="40" width="560" height="320" rx="6" fill="#2A2521" stroke="#3D342D"/>
+  <g fill="#3D342D">
+    <circle cx="64" cy="64" r="5"/><circle cx="82" cy="64" r="5"/><circle cx="100" cy="64" r="5"/>
+  </g>
+  <circle cx="64" cy="64" r="5" fill="#D98A63"/>
+  <line x1="40" y1="84" x2="600" y2="84" stroke="#3D342D"/>
+  <g font-family="Consolas, monospace" font-size="15" fill="#E8DED2">
+    <text x="66" y="118" fill="#8E8379">$ git log --oneline</text>
+    <text x="66" y="150"><tspan fill="#D98A63">f0d15b4</tspan> refactor: 优化文案与能力区</text>
+    <text x="66" y="178"><tspan fill="#D98A63">dfda453</tspan> docs: 添加网站规划文档</text>
+    <text x="66" y="206"><tspan fill="#D98A63">fedeadc</tspan> feat: 添加交互脚本</text>
+    <text x="66" y="234"><tspan fill="#D98A63">29bad99</tspan> style: 完成页面样式</text>
+    <text x="66" y="262"><tspan fill="#D98A63">279876d</tspan> feat: 添加页面主体</text>
+    <text x="66" y="290"><tspan fill="#D98A63">0f6e76e</tspan> init: 初始化项目</text>
+    <text x="66" y="330" fill="#8E8379">$ <tspan fill="#E8DED2">git push origin main</tspan></text>
+  </g>
+</svg>

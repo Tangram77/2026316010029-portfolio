@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用 AI 写页面，哪些能信、哪些要自己改 · 卿筱苑的博客</title>
+  <meta name="description" content="AI 出初稿很快，但结构和文案的取舍还得自己判断。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../index.html#posts">文章</a>
+          <a href="../archive.html">归档</a>
+          <a href="../about.html">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <article class="wrap article">
+    <a class="back" href="../index.html">← 返回首页</a>
+
+    <div class="article-head">
+      <span class="cat tech">技术</span>
+      <h1>用 AI 写页面，哪些能信、哪些要自己改</h1>
+      <div class="article-meta">
+        <span>2026.11.30</span>
+        <span>约 5 分钟</span>
+        <span>#AI #开发流程</span>
+      </div>
+    </div>
+
+    <figure class="article-cover">
+      <img src="../assets/cover-ai.svg" alt="人工判断与 AI 初稿的关系图">
+    </figure>
+
+    <div class="article-body">
+      <p>这个网站是我用 AI 辅助做的。从最初的结构草案到具体的 CSS，AI 都帮了不少忙。但用得越久越清楚：它能提速，不能替你做判断。</p>
+
+      <h2>AI 擅长的部分</h2>
+
+      <ul>
+        <li><strong>铺结构</strong>：给它一句需求，它能很快给出一套完整的板块划分，省掉从零想的时间。</li>
+        <li><strong>写样式</strong>：响应式断点、flex/grid 布局、配色方案，这类常规代码它写得又快又稳。</li>
+        <li><strong>出候选文案</strong>：同一个意思给你三四种说法，挑一个再改。</li>
+        <li><strong>查错</strong>：把报错贴给它，往往能指出问题在哪。</li>
+      </ul>
+
+      <h2>必须自己判断的部分</h2>
+
+      <ul>
+        <li><strong>内容真假</strong>：AI 会顺手编一些“我很擅长 XX”的话，如果与实际不符，就是给自己挖坑。</li>
+        <li><strong>取舍</strong>：它倾向于把所有内容都堆上去，页面因此显得空而无重点。</li>
+        <li><strong>细节正确性</strong>：路径、命令、配置项，看着对不一定真能跑，要自己验证。</li>
+        <li><strong>语气</strong>：AI 写的文案容易“模板腔”，需要改成自己的说法。</li>
+      </ul>
+
+      <blockquote>
+        <p>AI 负责“快”，人负责“对”。把这两件事混在一起，出来的东西就会既要不得又改不动。</p>
+      </blockquote>
+
+      <h2>我实际的用法</h2>
+
+      <figure>
+        <img src="../assets/diagram-ai-loop.svg" alt="我实际的工作顺序：自己定方向，AI 出初稿，我逐条判断">
+        <figcaption>我实际的工作顺序：自己定方向，AI 出初稿，我逐条判断</figcaption>
+      </figure>
+
+      <p>我的流程是：先自己想清楚要什么 → 描述给 AI → 拿到初稿 → 逐条看、删、改 → 在浏览器里渲染验证 → 不行就再问一轮。</p>
+
+      <p>关键是中间那步“逐条看”。AI 给的代码我基本都会读一遍，尤其是路径引用和样式选择器——这两处最容易出问题，也最容易在截图时暴露。</p>
+
+      <h2>一个具体的例子</h2>
+
+      <p>初版页面里，AI 给我写了一段“这个作品集展示了我的三项真实实践”，读起来很正式，但其实是废话——访问者不需要被告知这是“展示”。后来我把这类句子全删了，换成具体内容。</p>
+
+      <p>还有两个更实际的例子，都是这次真切踩到的。</p>
+
+      <p>一个是 <code>white-space: nowrap</code>。AI 给的初版样式里，项目卡片中那段模拟终端的文字加了这一行，桌面上看很整齐。我是用无头浏览器截整页图时才发现问题的：窗口一窄，那一行直接被截断，后面的内容全没了。代码本身没报错，只有真的渲染出来才看得见。</p>
+
+      <p>另一个是颜色被写死。它把导航高亮的颜色直接写在 JavaScript 里（<code>#C96F4A</code>），没有走 CSS 变量。后来我把主题色整体调深，页面其他地方都跟着变了，只有导航高亮还是旧颜色。这种问题读代码很难发现，对比两张截图才看得出来。</p>
+
+      <p>这两次的共同点是：问题不在「代码写得对不对」，而在「它不知道你的约束」。它不知道窄屏会怎样，也不知道你之后要改配色。这些只能由写的人提前想，或者事后验证。</p>
+
+      <h2>小结</h2>
+
+      <p>把 AI 当成一个反应很快的实习生：它能干活，但方向和验收得你来。这样用它，效率是真的高；当成万能答案，最后返工的也是自己。</p>
+    </div>
+
+    <a class="back" href="../index.html">← 返回首页</a>
+  </article>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>

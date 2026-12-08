@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img">
+  <rect width="760" height="300" fill="#F3EADD"/>
+  <line x1="60" y1="150" x2="700" y2="150" stroke="#2B2623" stroke-opacity="0.28"/>
+  <g font-family="Consolas, monospace" font-size="12">
+    <circle cx="90" cy="150" r="9" fill="#F3EADD" stroke="#A85436" stroke-width="2"/>
+    <text x="90" y="108" text-anchor="middle" fill="#6E665F">C1</text>
+    <text x="90" y="186" text-anchor="middle" fill="#2B2623">init</text>
+    <text x="90" y="208" text-anchor="middle" fill="#6E665F">项目骨架</text>
+    <text x="90" y="234" text-anchor="middle" fill="#6E665F" font-size="11">0f6e76e</text>
+    <circle cx="230" cy="150" r="9" fill="#F3EADD" stroke="#A85436" stroke-width="2"/>
+    <text x="230" y="108" text-anchor="middle" fill="#6E665F">C2</text>
+    <text x="230" y="186" text-anchor="middle" fill="#2B2623">feat</text>
+    <text x="230" y="208" text-anchor="middle" fill="#6E665F">页面主体</text>
+    <text x="230" y="234" text-anchor="middle" fill="#6E665F" font-size="11">279876d</text>
+    <circle cx="370" cy="150" r="9" fill="#F3EADD" stroke="#A85436" stroke-width="2"/>
+    <text x="370" y="108" text-anchor="middle" fill="#6E665F">C3</text>
+    <text x="370" y="186" text-anchor="middle" fill="#2B2623">style</text>
+    <text x="370" y="208" text-anchor="middle" fill="#6E665F">样式</text>
+    <text x="370" y="234" text-anchor="middle" fill="#6E665F" font-size="11">29bad99</text>
+    <circle cx="510" cy="150" r="9" fill="#F3EADD" stroke="#A85436" stroke-width="2"/>
+    <text x="510" y="108" text-anchor="middle" fill="#6E665F">C4</text>
+    <text x="510" y="186" text-anchor="middle" fill="#2B2623">feat</text>
+    <text x="510" y="208" text-anchor="middle" fill="#6E665F">交互脚本</text>
+    <text x="510" y="234" text-anchor="middle" fill="#6E665F" font-size="11">fedeadc</text>
+    <circle cx="650" cy="150" r="9" fill="#F3EADD" stroke="#A85436" stroke-width="2"/>
+    <text x="650" y="108" text-anchor="middle" fill="#6E665F">C5</text>
+    <text x="650" y="186" text-anchor="middle" fill="#2B2623">docs</text>
+    <text x="650" y="208" text-anchor="middle" fill="#6E665F">规划文档</text>
+    <text x="650" y="234" text-anchor="middle" fill="#6E665F" font-size="11">dfda453</text>
+  </g>
+  <text x="60" y="60" font-family="Consolas, monospace" font-size="12" fill="#A85436" letter-spacing="2">ONE CHANGE PER COMMIT</text>
+  <text x="700" y="60" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#6E665F" letter-spacing="1">main</text></svg>

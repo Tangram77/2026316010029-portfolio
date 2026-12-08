@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+  <rect width="640" height="400" fill="#F3EADD"/>
+  <rect width="12" height="400" fill="#7A7A7A"/>
+  <text x="60" y="72" font-family="Consolas, monospace" font-size="13" letter-spacing="3" fill="#7A7A7A">ESSAY</text>
+  <text x="580" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#6E665F">2026</text>
+  <line x1="60" y1="92" x2="580" y2="92" stroke="#7A7A7A" stroke-opacity="0.35"/>
+  <text x="52" y="334" font-family="Georgia, 'Times New Roman', serif" font-size="160" font-weight="700" fill="#7A7A7A" fill-opacity="0.15">08</text>
+  <g stroke="#7A7A7A">
+    <line x1="392" y1="210" x2="572" y2="210" stroke-opacity="0.45"/>
+    <line x1="392" y1="210" x2="392" y2="188" stroke-opacity="0.25"/>
+    <line x1="452" y1="210" x2="452" y2="196" stroke-opacity="0.25"/>
+    <line x1="512" y1="210" x2="512" y2="180" stroke-opacity="0.25"/>
+    <line x1="572" y1="210" x2="572" y2="168" stroke-opacity="0.25"/>
+    <circle cx="512" cy="210" r="7" fill="#7A7A7A" stroke="none"/>
+  </g>
+</svg>

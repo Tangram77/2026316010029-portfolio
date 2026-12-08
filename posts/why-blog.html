@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>为什么我想做一个自己的网站 · 卿筱苑的博客</title>
+  <meta name="description" content="在社交平台发内容很方便，但我还是想要一块完全属于自己的地方。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../index.html#posts">文章</a>
+          <a href="../archive.html">归档</a>
+          <a href="../about.html">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <article class="wrap article">
+    <a class="back" href="../index.html">← 返回首页</a>
+
+    <div class="article-head">
+      <span class="cat essay">随笔</span>
+      <h1>为什么我想做一个自己的网站</h1>
+      <div class="article-meta">
+        <span>2026.11.12</span>
+        <span>约 3 分钟</span>
+        <span>#随笔 #开始</span>
+      </div>
+    </div>
+
+    <figure class="article-cover">
+      <img src="../assets/cover-why-blog.svg" alt="一条属于自己的线">
+    </figure>
+
+    <div class="article-body">
+      <p>现在发东西的地方太多了：朋友圈、小红书、微博、B 站。想发什么都能发，而且不用自己搭。那为什么还要费劲做一个网站？</p>
+
+      <p>我想了几个理由，不一定对。</p>
+
+      <h2>第一，网站是自己的</h2>
+
+      <p>平台的规则随时会变，账号可能被封，内容可能被限流。但一个自己部署的静态站，文件在我手里，服务器我租着，只要域名还在，它就一直是我的。这种确定感很踏实。</p>
+
+      <h2>第二，没有算法</h2>
+
+      <p>在平台上，内容是喂给推荐系统的，写得再好也可能没人看见。自己的网站不需要讨好算法，想写长就写长，想放什么就放什么。</p>
+
+      <h2>第三，它逼我把东西做完整</h2>
+
+      <p>在平台发一句话很简单。做一个网站，就得想结构、想配色、想怎么让人读下去。这个过程本身就是训练。</p>
+
+      <blockquote>
+        <p>一个网站不需要很多人访问。它只是让我把想说的东西，认真地说完。</p>
+      </blockquote>
+
+      <h2>它现在长什么样</h2>
+
+      <p>技术上是静态站：HTML、CSS、原生 JavaScript，没有框架，没有数据库。用 Git 管版本，部署在 Linux 服务器的 Nginx 上。简单，但每个文件我都看得懂。</p>
+
+      <p>内容上分几块：技术笔记、生活记录、兴趣爱好。以后可能会加，也可能删掉一些。反正是自己的地方，随时能改。</p>
+
+      <h2>写给以后的自己</h2>
+
+      <p>希望半年后打开这个网站，还能认出这是自己做的。如果那时候觉得现在的文案很幼稚，说明我在往前走——那就再改一版。</p>
+    </div>
+
+    <a class="back" href="../index.html">← 返回首页</a>
+  </article>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>

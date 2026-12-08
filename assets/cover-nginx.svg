@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+  <rect width="640" height="400" fill="#F3EADD"/>
+  <rect width="12" height="400" fill="#A85436"/>
+  <text x="60" y="72" font-family="Consolas, monospace" font-size="13" letter-spacing="3" fill="#A85436">TECH</text>
+  <text x="580" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#6E665F">2026</text>
+  <line x1="60" y1="92" x2="580" y2="92" stroke="#A85436" stroke-opacity="0.35"/>
+  <text x="52" y="334" font-family="Georgia, 'Times New Roman', serif" font-size="160" font-weight="700" fill="#A85436" fill-opacity="0.15">02</text>
+  <g stroke="#A85436" stroke-opacity="0.55" fill="none">
+    <rect x="392" y="130" width="180" height="44" rx="4" stroke-opacity="0.6"/>
+    <circle cx="414" cy="152" r="4" fill="#A85436" stroke="none"/>
+    <line x1="438" y1="152" x2="546" y2="152" stroke-opacity="0.35"/>
+    <rect x="392" y="188" width="180" height="44" rx="4" stroke-opacity="0.6"/>
+    <circle cx="414" cy="210" r="4" fill="#A85436" stroke="none"/>
+    <line x1="438" y1="210" x2="546" y2="210" stroke-opacity="0.35"/>
+    <rect x="392" y="246" width="180" height="44" rx="4" stroke-opacity="0.6"/>
+    <circle cx="414" cy="268" r="4" fill="#A85436" stroke="none"/>
+    <line x1="438" y1="268" x2="546" y2="268" stroke-opacity="0.35"/>
+    <line x1="482" y1="174" x2="482" y2="188"/>
+    <line x1="482" y1="232" x2="482" y2="246"/>
+  </g>
+</svg>

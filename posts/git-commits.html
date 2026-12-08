@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git 分次提交：为什么我不用一次提交搞定 · 卿筱苑的博客</title>
+  <meta name="description" content="把一次作业拆成五次有意义的提交，不只是为了好看，更是为了让每一步都能解释清楚。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A85436'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFFDF9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">卿筱苑<span>BLOG</span></a>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-dot"></span><span class="theme-label">深色</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航" aria-expanded="false">菜单</button>
+        <nav class="nav" id="siteNav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../index.html#posts">文章</a>
+          <a href="../archive.html">归档</a>
+          <a href="../about.html">关于</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <article class="wrap article">
+    <a class="back" href="../index.html">← 返回首页</a>
+
+    <div class="article-head">
+      <span class="cat tech">技术</span>
+      <h1>Git 分次提交：为什么我不用一次提交搞定</h1>
+      <div class="article-meta">
+        <span>2026.12.05</span>
+        <span>约 5 分钟</span>
+        <span>#Git #版本管理</span>
+      </div>
+    </div>
+
+    <figure class="article-cover">
+      <img src="../assets/cover-git.svg" alt="Git 提交记录示意图">
+    </figure>
+
+    <div class="article-body">
+      <p>第一次用 Git 的时候，我的做法是：把所有文件改完，然后 <code>git add .</code>，再写一句“完成作业”，提交。整个项目只有一条提交记录，看上去干净，其实什么信息都没有。</p>
+
+      <p>这学期被要求“提交记录不少于 5 次”，才逼着我把提交拆开。拆完之后我才发现，分次提交不是为了凑数量，而是为了让历史读得懂。</p>
+
+      <h2>一次提交只做一件事</h2>
+
+      <figure>
+        <img src="../assets/diagram-git-timeline.svg" alt="五次提交各自只做一件事，历史才读得懂">
+        <figcaption>五次提交各自只做一件事，历史才读得懂</figcaption>
+      </figure>
+
+      <p>我的做法是按“变更单元”拆分，每次提交只包含一个明确的事情：</p>
+
+      <pre><code>init: 初始化项目结构与 README
+feat: 添加网站页面主体
+style: 完成页面样式
+feat: 添加交互脚本
+docs: 添加网站规划文档</code></pre>
+
+      <p>这样拆的好处很直接：如果后面页面样式出了问题，我知道去看 <code>style</code> 那一次提交改了什么；如果只想知道页面结构怎么来的，看 <code>feat</code> 那一次就够。</p>
+
+      <blockquote>
+        <p>提交历史是写给自己和别人的说明书。如果一条记录里塞了五个改动，它就等于什么都没说。</p>
+      </blockquote>
+
+      <h2>提交信息加类型前缀</h2>
+
+      <p>我在提交信息前面加了类型前缀，用起来很省事：</p>
+
+      <ul>
+        <li><code>init</code>：初始化项目</li>
+        <li><code>feat</code>：新增功能或页面</li>
+        <li><code>style</code>：只改样式</li>
+        <li><code>docs</code>：只改文档</li>
+        <li><code>refactor</code>：重构，不改变外部行为</li>
+      </ul>
+
+      <p>这样一来，<code>git log --oneline</code> 的输出本身就是一条时间线，不用点进去也能大致看出开发的顺序。</p>
+
+      <h2>用 SourceTree 做提交，也不影响拆分</h2>
+
+      <p>这门课要求用 SourceTree 提交。图形界面反而更容易做到“只勾选这一次要提交的文件”——把其他文件的勾去掉就行，比命令行一次 <code>git add .</code> 更不容易手滑。</p>
+
+      <p>我的流程是：改完一批文件 → 在文件状态里只勾选这一批 → 暂存 → 写提交信息 → 提交 → 推送。每次提交前我都会看一眼“这次到底改了什么”，确认没有混进别的改动。</p>
+
+      <h2>最后</h2>
+
+      <p>分次提交会让历史变长，但它也让项目变得可追溯。现在回头看这五次提交，我能清楚讲出每一步做了什么、为什么这么做——这大概就是版本管理真正的用处。</p>
+    </div>
+
+    <a class="back" href="../index.html">← 返回首页</a>
+  </article>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> 卿筱苑 · 学号 2026316010029</span>
+      <span>Built with AI assistance · Deployed on Linux + Nginx</span>
+    </div>
+  </footer>
+</body>
+</html>
